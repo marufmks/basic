@@ -1,0 +1,5 @@
+*.sqlite*
+composer.lock
+vendor/
+.env
+.env.example
