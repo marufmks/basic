@@ -5,7 +5,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\admin\ProfileController as AdminProfileController;
 
 Route::get('/', function () {
-    return view('welcome');
+    return view('backend.profile.login');
 });
 
 Route::get('/dashboard', function () {
